@@ -1,0 +1,1 @@
+# Graphology-CNN-Based-Handwriting-Personality-Analysis
